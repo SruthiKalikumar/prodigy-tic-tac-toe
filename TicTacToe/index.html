@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Tic-Tac-Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Particle Canvas -->
+<canvas id="particles"></canvas>
+
+<div class="setup" id="setup">
+  <h2>Enter Player Names</h2>
+  <input type="text" id="playerX" placeholder="Player X Name">
+  <input type="text" id="playerO" placeholder="Player O Name">
+  <button onclick="startGame()">Start Game</button>
+</div>
+
+<div class="container">
+  <h1>✨ Smart Tic-Tac-Toe</h1>
+  <p id="status">Player X's Turn</p>
+
+  <div id="board" class="board"></div>
+
+  <div class="controls">
+    <button onclick="restartGame()">Restart</button>
+    <button onclick="toggleAI()" id="aiBtn">AI: OFF</button>
+  </div>
+
+  <div class="scoreboard">
+    <span>X: <span id="xScore">0</span></span>
+    <span>O: <span id="oScore">0</span></span>
+    <span>Draw: <span id="drawScore">0</span></span>
+  </div>
+</div>
+
+<div class="leaderboard">
+  <h3>🏆 Leaderboard</h3>
+  <ul id="leaderboardList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
